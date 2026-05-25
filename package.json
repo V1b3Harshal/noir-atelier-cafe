@@ -1,0 +1,8 @@
+{
+  "name": "noir-atelier-cafe",
+  "version": "1.0.0",
+  "description": "Static café landing page",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  }
+}
